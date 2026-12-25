@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 1091,
       "digest": "sha256:3b94b2ac8e73bd16f3803ceea1ba5c08b1c80a3c9b27f75c5b8a9d4d76ff7e00",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-12-20T21:33:55Z",
       "updated_at": "2026-12-20T21:33:55Z",
       "browser_download_url": "https://github.com/openai/openai-cli/releases/download/v1.66.1/openai.sh"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 2501,
       "digest": "sha256:26d6ba0c319e562912ffe80c2d3307a00a1af6432d14e812009c08c965e93794",
-      "download_count": 89,
+      "download_count": 95,
       "created_at": "2026-12-20T21:33:54Z",
       "updated_at": "2026-12-20T21:33:55Z",
       "browser_download_url": "https://github.com/openai/openai-cli/releases/download/v1.66.1/openai_1.66.1_checksums.txt"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 29111581,
       "digest": "sha256:cda2226d7989d5009bd3253530b00fd702013277da6be2804f77f389017b8942",
-      "download_count": 250,
+      "download_count": 263,
       "created_at": "2026-12-20T21:33:42Z",
       "updated_at": "2026-12-20T21:33:43Z",
       "browser_download_url": "https://github.com/openai/openai-cli/releases/download/v1.66.1/openai_1.66.1_linux_amd64.tar.gz"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 27684774,
       "digest": "sha256:776a1f5ad5689f25d8ad06f9c0eedd72a9c1060f85ff5537203399bf8fc3b72f",
-      "download_count": 46,
+      "download_count": 47,
       "created_at": "2026-12-20T21:33:42Z",
       "updated_at": "2026-12-20T21:33:43Z",
       "browser_download_url": "https://github.com/openai/openai-cli/releases/download/v1.66.1/openai_1.66.1_linux_arm64.tar.gz"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 30283222,
       "digest": "sha256:39a3341738787cca41129acce3fdf009b142673af52667ee487525daeefb68aa",
-      "download_count": 21,
+      "download_count": 23,
       "created_at": "2026-12-20T21:33:44Z",
       "updated_at": "2026-12-20T21:33:46Z",
       "browser_download_url": "https://github.com/openai/openai-cli/releases/download/v1.66.1/openai_1.66.1_macos_amd64.zip"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 28817108,
       "digest": "sha256:c06f0778240b10205248f0accf87cf199ac5221503c89c0c392358eafcd4d1dc",
-      "download_count": 513,
+      "download_count": 525,
       "created_at": "2026-12-20T21:33:44Z",
       "updated_at": "2026-12-20T21:33:46Z",
       "browser_download_url": "https://github.com/openai/openai-cli/releases/download/v1.66.1/openai_1.66.1_macos_arm64.zip"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 28631525,
       "digest": "sha256:a423c8de736a5b9721aa75e405120a24c8f8b81f9519595f9ead588663d9911c",
-      "download_count": 57,
+      "download_count": 59,
       "created_at": "2026-12-20T21:33:44Z",
       "updated_at": "2026-12-20T21:33:46Z",
       "browser_download_url": "https://github.com/openai/openai-cli/releases/download/v1.66.1/openai_1.66.1_windows_386.zip"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 29607400,
       "digest": "sha256:47af6cbde484c363ca015544fb396cc9acf92e7902fb1217491249f632bb2634",
-      "download_count": 334,
+      "download_count": 349,
       "created_at": "2026-12-20T21:33:46Z",
       "updated_at": "2026-12-20T21:33:48Z",
       "browser_download_url": "https://github.com/openai/openai-cli/releases/download/v1.66.1/openai_1.66.1_windows_amd64.zip"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 27799644,
       "digest": "sha256:237081db43f6afb8af91c5f40221438847f7cb7f8cf945901c51207dc4defd15",
-      "download_count": 82,
+      "download_count": 86,
       "created_at": "2026-12-20T21:33:44Z",
       "updated_at": "2026-12-20T21:33:46Z",
       "browser_download_url": "https://github.com/openai/openai-cli/releases/download/v1.66.1/openai_1.66.1_windows_arm64.zip"
