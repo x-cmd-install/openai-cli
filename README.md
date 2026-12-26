@@ -41,18 +41,18 @@ Total: **576,527** lines of code across **2604** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 144 · **Merged PRs**: 995 · **Open PRs**: 3 · **Closed issues**: 25 · **Open issues**: 1 · **Commits**: 1063
+- **Releases**: 144 · **Merged PRs**: 995 · **Open PRs**: 5 · **Closed issues**: 25 · **Open issues**: 1 · **Commits**: 1063
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 18 | 278 | 3 | 1 | 0 | 288 |
-| last60d | 2026-10-26 | 53 | 442 | 3 | 4 | 0 | 434 |
-| 90d | 2026-09-26 | 97 | 750 | 3 | 7 | 0 | 749 |
-| last180d | 2026-06-28 | 100 | 979 | 3 | 21 | 0 | 999 |
-| 360d | 2025-12-30 | 100 | 995 | 3 | 25 | 1 | 1054 |
-| last720d | 2025-01-04 | 100 | 995 | 3 | 25 | 1 | 1063 |
+| 30d | 2026-11-26 | 18 | 278 | 5 | 1 | 0 | 288 |
+| last60d | 2026-10-27 | 48 | 424 | 5 | 4 | 0 | 434 |
+| 90d | 2026-09-27 | 91 | 749 | 5 | 7 | 0 | 749 |
+| last180d | 2026-06-29 | 100 | 979 | 5 | 21 | 0 | 999 |
+| 360d | 2025-12-31 | 100 | 995 | 5 | 25 | 1 | 1054 |
+| last720d | 2025-01-05 | 100 | 995 | 5 | 25 | 1 | 1063 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for openai-cli lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:18:00Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T07:01:26Z._
