@@ -37,7 +37,7 @@ Total: **576,527** lines of code across **2604** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,217 · **Forks**: 104 · **Open issues**: 26 · **Contributors**: 44
+- **Stars**: 1,219 · **Forks**: 104 · **Open issues**: 26 · **Contributors**: 44
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **576,527** lines of code across **2604** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 18 | 278 | 5 | 1 | 0 | 288 |
-| last60d | 2026-10-28 | 45 | 414 | 5 | 4 | 0 | 434 |
-| 90d | 2026-09-28 | 90 | 736 | 5 | 7 | 0 | 749 |
-| last180d | 2026-06-30 | 100 | 979 | 5 | 21 | 0 | 999 |
-| 360d | 2026-01-01 | 100 | 995 | 5 | 25 | 1 | 1054 |
-| last720d | 2025-01-06 | 100 | 995 | 5 | 25 | 1 | 1063 |
+| 30d | 2026-11-28 | 18 | 272 | 5 | 1 | 0 | 201 |
+| last60d | 2026-10-29 | 44 | 405 | 5 | 4 | 0 | 397 |
+| 90d | 2026-09-29 | 88 | 724 | 5 | 7 | 0 | 688 |
+| last180d | 2026-07-01 | 100 | 979 | 5 | 21 | 0 | 999 |
+| 360d | 2026-01-02 | 100 | 995 | 5 | 25 | 1 | 1054 |
+| last720d | 2025-01-07 | 100 | 995 | 5 | 25 | 1 | 1063 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for openai-cli lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:37:40Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:53:40Z._
