@@ -1,0 +1,178 @@
+about:
+  description: "Install and use the official OpenAI command-line tool for Responses, structured outputs, images, speech, and shell workflows."
+  license: Apache-2.0
+  homepage: 
+  head: 0c8d436
+  archived: false
+  latestVersion: "v1.66.1"
+  latestRelease: "v1.66.1"
+  latestPrerelease: ""
+  collectedAt: 2026-12-29T08:08:47Z
+timeline:
+  created: 2026-05-01
+  lastCommit: 2026-12-29
+  lastVersion: 2026-12-20
+  lastRelease: 2026-12-20
+  lastPrerelease: 
+popularity:
+  star: 1221
+  watcher: 10
+  fork: 104
+  release: 144
+  contributor: 45
+  pullRequest: 1083
+  issue: 29
+language:
+  Go: 16475114
+  Python: 1738955
+  Shell: 599605
+  JavaScript: 172343
+  PowerShell: 149749
+  Tape: 13954
+  HTML: 5442
+  CSS: 1480
+  Batchfile: 532
+totalBytes: 19157174
+recent:
+  last30d:
+    since: 2026-11-29
+    release: 16
+    mergedPR: 280
+    openPR: 4
+    closedIssue: 2
+    openIssue: 2
+    commit: 0
+  last60d:
+    since: 2026-10-30
+    release: 41
+    mergedPR: 418
+    openPR: 4
+    closedIssue: 5
+    openIssue: 2
+    commit: 0
+  last90d:
+    since: 2026-09-30
+    release: 81
+    mergedPR: 729
+    openPR: 4
+    closedIssue: 8
+    openIssue: 2
+    commit: 0
+  last180d:
+    since: 2026-07-02
+    release: 100
+    mergedPR: 996
+    openPR: 4
+    closedIssue: 22
+    openIssue: 2
+    commit: 0
+  last360d:
+    since: 2026-01-03
+    release: 100
+    mergedPR: 1012
+    openPR: 4
+    closedIssue: 26
+    openIssue: 3
+    commit: 0
+  last720d:
+    since: 2025-01-08
+    release: 100
+    mergedPR: 1012
+    openPR: 4
+    closedIssue: 26
+    openIssue: 3
+    commit: 1080
+total:
+  release: 144
+  mergedPR: 1012
+  openPR: 4
+  closedIssue: 26
+  openIssue: 3
+  commit: 1080
+---
+path: /home/runner/.x-repo/github.com/openai/openai-cli
+collectedAt: 2026-12-29T08:08:54Z
+loc:
+  Go:
+    code: 410732
+    comments: 10765
+    blanks: 23378
+    files: 2346
+  Yaml:
+    code: 116733
+    comments: 17
+    blanks: 1243
+    files: 1
+  Python:
+    code: 31083
+    comments: 554
+    blanks: 3135
+    files: 155
+  Sh:
+    code: 8276
+    comments: 333
+    blanks: 239
+    files: 103
+  JavaScript:
+    code: 3122
+    comments: 96
+    blanks: 138
+    files: 22
+  Json:
+    code: 2564
+    comments: 0
+    blanks: 0
+    files: 10
+  PowerShell:
+    code: 2267
+    comments: 90
+    blanks: 27
+    files: 9
+  Bash:
+    code: 1772
+    comments: 124
+    blanks: 148
+    files: 24
+  Zsh:
+    code: 862
+    comments: 77
+    blanks: 46
+    files: 7
+  Fish:
+    code: 842
+    comments: 69
+    blanks: 31
+    files: 8
+  Html:
+    code: 110
+    comments: 0
+    blanks: 0
+    files: 2
+  Css:
+    code: 107
+    comments: 0
+    blanks: 0
+    files: 2
+  Batch:
+    code: 19
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 11685
+    blanks: 3494
+    files: 99
+  Text:
+    code: 0
+    comments: 329
+    blanks: 97
+    files: 3
+total:
+  code: 578655
+  comments: 24149
+  blanks: 31976
+  files: 2792
+---
+
+---
