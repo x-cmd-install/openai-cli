@@ -14,13 +14,13 @@ x install openai-cli
 
 ## Code insight
 
-Total: **578,489** lines of code across **2627** files in the top 5 languages.
+Total: **578,964** lines of code across **2635** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 410,732 | 10,765 | 23,378 | 2346 |
+| Go | 411,185 | 10,792 | 23,423 | 2354 |
 | Yaml | 116,733 | 17 | 1,243 | 1 |
-| Python | 31,083 | 554 | 3,135 | 155 |
+| Python | 31,105 | 556 | 3,139 | 155 |
 | Sh | 8,276 | 333 | 239 | 103 |
 | JavaScript | 3,122 | 96 | 138 | 22 |
 
@@ -37,22 +37,22 @@ Total: **578,489** lines of code across **2627** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,221 · **Forks**: 104 · **Open issues**: 29 · **Contributors**: 45
+- **Stars**: 1,224 · **Forks**: 104 · **Open issues**: 29 · **Contributors**: 45
 
 ## Totals (cumulative)
 
-- **Releases**: 144 · **Merged PRs**: 1012 · **Open PRs**: 4 · **Closed issues**: 26 · **Open issues**: 3 · **Commits**: 1080
+- **Releases**: 144 · **Merged PRs**: 1019 · **Open PRs**: 3 · **Closed issues**: 28 · **Open issues**: 1 · **Commits**: 1087
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 16 | 280 | 4 | 2 | 2 | 0 |
-| last60d | 2026-10-30 | 41 | 418 | 4 | 5 | 2 | 0 |
-| 90d | 2026-09-30 | 81 | 729 | 4 | 8 | 2 | 0 |
-| last180d | 2026-07-02 | 100 | 996 | 4 | 22 | 2 | 0 |
-| 360d | 2026-01-03 | 100 | 1012 | 4 | 26 | 3 | 0 |
-| last720d | 2025-01-08 | 100 | 1012 | 4 | 26 | 3 | 1080 |
+| 30d | 2026-11-30 | 14 | 255 | 3 | 4 | 0 | 225 |
+| last60d | 2026-10-31 | 41 | 422 | 3 | 7 | 0 | 421 |
+| 90d | 2026-10-01 | 76 | 730 | 3 | 9 | 0 | 712 |
+| last180d | 2026-07-03 | 100 | 1003 | 3 | 24 | 0 | 1023 |
+| 360d | 2026-01-04 | 100 | 1019 | 3 | 28 | 1 | 1078 |
+| last720d | 2025-01-09 | 100 | 1019 | 3 | 28 | 1 | 1087 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for openai-cli lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T08:09:16Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:38:14Z._
