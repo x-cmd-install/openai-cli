@@ -14,12 +14,12 @@ x install openai-cli
 
 ## Code insight
 
-Total: **578,964** lines of code across **2635** files in the top 5 languages.
+Total: **578,983** lines of code across **2635** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 411,185 | 10,792 | 23,423 | 2354 |
-| Yaml | 116,733 | 17 | 1,243 | 1 |
+| Go | 411,193 | 10,792 | 23,423 | 2354 |
+| Yaml | 116,744 | 17 | 1,243 | 1 |
 | Python | 31,105 | 556 | 3,139 | 155 |
 | Sh | 8,276 | 333 | 239 | 103 |
 | JavaScript | 3,122 | 96 | 138 | 22 |
@@ -32,27 +32,27 @@ Total: **578,964** lines of code across **2635** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.66.1` (2026-12-20)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2026-12-31
 - **Assets in release**: 27
 
 ## Popularity
 
-- **Stars**: 1,224 · **Forks**: 104 · **Open issues**: 29 · **Contributors**: 45
+- **Stars**: 1,227 · **Forks**: 103 · **Open issues**: 29 · **Contributors**: 45
 
 ## Totals (cumulative)
 
-- **Releases**: 144 · **Merged PRs**: 1019 · **Open PRs**: 3 · **Closed issues**: 28 · **Open issues**: 1 · **Commits**: 1087
+- **Releases**: 144 · **Merged PRs**: 1022 · **Open PRs**: 3 · **Closed issues**: 28 · **Open issues**: 1 · **Commits**: 1090
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 14 | 255 | 3 | 4 | 0 | 225 |
-| last60d | 2026-10-31 | 41 | 422 | 3 | 7 | 0 | 421 |
-| 90d | 2026-10-01 | 76 | 730 | 3 | 9 | 0 | 712 |
-| last180d | 2026-07-03 | 100 | 1003 | 3 | 24 | 0 | 1023 |
-| 360d | 2026-01-04 | 100 | 1019 | 3 | 28 | 1 | 1078 |
-| last720d | 2025-01-09 | 100 | 1019 | 3 | 28 | 1 | 1087 |
+| 30d | 2026-12-01 | 13 | 249 | 3 | 4 | 0 | 228 |
+| last60d | 2026-11-01 | 40 | 425 | 3 | 7 | 0 | 424 |
+| 90d | 2026-10-02 | 74 | 728 | 3 | 9 | 0 | 715 |
+| last180d | 2026-07-04 | 100 | 1006 | 3 | 24 | 0 | 1026 |
+| 360d | 2026-01-05 | 100 | 1022 | 3 | 28 | 1 | 1081 |
+| last720d | 2025-01-10 | 100 | 1022 | 3 | 28 | 1 | 1090 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for openai-cli lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:38:14Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:28:23Z._
